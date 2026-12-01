@@ -41,4 +41,4 @@ weight: 2
 | Tue, 4/20 | Lec 19: Literature Review Practices | | |
 | Thu, 4/22 | Lec 20: Robot Learning Evaluation and Benchmarks | | |
 | Tue, 4/27 | Lec 21: Experimental Design and Inferential Statistics | | |
-| Thu, 4/29 | Research Paper 8: Evaluation of Robotic Systems | [What Are We Actually Benchmarking in Robot Manipulation? (CoRL 26)](https://arxiv.org/html/2606.04233v1) | |
+| Thu, 4/29 | Research Paper 6: Evaluation of Robotic Systems | [What Are We Actually Benchmarking in Robot Manipulation? (CoRL 26)](https://arxiv.org/html/2606.04233v1) | |
